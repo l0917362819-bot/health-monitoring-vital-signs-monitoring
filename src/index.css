@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-surface: #090B10;
+  --color-on-surface: #EEF0FE;
+  --color-surface-container: #11151E;
+  --color-surface-container-high: #181E2C;
+  --color-on-surface-variant: #A8ABB7;
+  --color-outline: #5A5E69;
+  --color-outline-variant: #242D40;
+
+  --color-primary: #00E5FF;
+  --color-on-primary: #001F24;
+  --color-primary-container: #00363D;
+  --color-on-primary-container: #9CF0FF;
+
+  --color-secondary: #A78BFA;
+  --color-on-secondary: #21005E;
+  --color-secondary-container: #381385;
+  --color-on-secondary-container: #E8DDFF;
+
+  --color-success: #10B981;
+  --color-on-success: #052E16;
+  --color-success-container: #064E3B;
+  --color-on-success-container: #A7F3D0;
+
+  --color-warning: #F59E0B;
+  --color-on-warning: #251A00;
+  --color-warning-container: #451A03;
+  --color-on-warning-container: #FDE68A;
+
+  --color-error: #FF4D6D;
+  --color-on-error: #180005;
+  --color-error-container: #4C0519;
+  --color-on-error-container: #FFDAD6;
+
+  --font-display: "Poppins", sans-serif;
+  --font-headline: "Poppins", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-label: "Commissioner", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-page-margin: 16px;
+}
+
+@layer utilities {
+  .telemetry-card-glow {
+    box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.04);
+  }
+  .dock-shadow {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
+  }
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-headline-lg {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-headline-md {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.15px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-body-md {
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+  .text-label-md {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.4px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 10px;
+    line-height: 13px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .text-mono-xl {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-mono-lg {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+  .text-mono-md {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-mono-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

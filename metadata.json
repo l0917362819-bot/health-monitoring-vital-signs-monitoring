@@ -1,0 +1,6 @@
+{
+  "name": "Aegis BioTelemetry",
+  "description": "Precision physiological command center, multi-sensor telemetry diagnostics, longitudinal trend analytics, and guided autonomic checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
